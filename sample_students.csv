@@ -1,0 +1,26 @@
+student_id,full_name,email,phone,department,semester,admission_year,gender,academic_status
+DEMO1001,Aarav Mehta,aarav.mehta@example.com,555-0101,Computer Science,2,2025,Male,Active
+DEMO1002,Ananya Rao,ananya.rao@example.com,555-0102,Computer Science,4,2024,Female,Active
+DEMO1003,Vihaan Shah,vihaan.shah@example.com,555-0103,Mechanical Engineering,3,2024,Male,Active
+DEMO1004,Isha Nair,isha.nair@example.com,555-0104,Electronics,5,2023,Female,Active
+DEMO1005,Arjun Patel,arjun.patel@example.com,555-0105,Civil Engineering,2,2025,Male,Active
+DEMO1006,Diya Iyer,diya.iyer@example.com,555-0106,Computer Science,6,2022,Female,Active
+DEMO1007,Kabir Joshi,kabir.joshi@example.com,555-0107,Electrical Engineering,4,2024,Male,Active
+DEMO1008,Meera Das,meera.das@example.com,555-0108,Electronics,3,2024,Female,Active
+DEMO1009,Reyansh Kulkarni,reyansh.kulkarni@example.com,555-0109,Mechanical Engineering,1,2026,Male,Active
+DEMO1010,Saanvi Menon,saanvi.menon@example.com,555-0110,Computer Science,5,2023,Female,Active
+DEMO1011,Aditya Verma,aditya.verma@example.com,555-0111,Civil Engineering,4,2024,Male,Active
+DEMO1012,Kiara Reddy,kiara.reddy@example.com,555-0112,Electrical Engineering,2,2025,Female,Active
+DEMO1013,Ishaan Kapoor,ishaan.kapoor@example.com,555-0113,Computer Science,3,2024,Male,Active
+DEMO1014,Myra Fernandes,myra.fernandes@example.com,555-0114,Electronics,6,2022,Female,Active
+DEMO1015,Atharv Sinha,atharv.sinha@example.com,555-0115,Mechanical Engineering,5,2023,Male,Active
+DEMO1016,Tara Banerjee,tara.banerjee@example.com,555-0116,Civil Engineering,1,2026,Female,Active
+DEMO1017,Krish Malhotra,krish.malhotra@example.com,555-0117,Electrical Engineering,3,2024,Male,Active
+DEMO1018,Avni Chawla,avni.chawla@example.com,555-0118,Computer Science,2,2025,Female,Active
+DEMO1019,Rudra Pillai,rudra.pillai@example.com,555-0119,Electronics,4,2024,Male,Active
+DEMO1020,Navya Shetty,navya.shetty@example.com,555-0120,Mechanical Engineering,6,2022,Female,Active
+DEMO1021,Dev Bhatia,dev.bhatia@example.com,555-0121,Civil Engineering,3,2024,Male,Active
+DEMO1022,Pari Khanna,pari.khanna@example.com,555-0122,Electrical Engineering,5,2023,Female,Active
+DEMO1023,Samarth Ghosh,samarth.ghosh@example.com,555-0123,Computer Science,1,2026,Male,Active
+DEMO1024,Anika Thomas,anika.thomas@example.com,555-0124,Electronics,2,2025,Female,Active
+DEMO1025,Yash Desai,yash.desai@example.com,555-0125,Mechanical Engineering,4,2024,Male,Active

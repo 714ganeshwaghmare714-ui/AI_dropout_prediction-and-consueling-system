@@ -1,0 +1,13 @@
+.env
+venv/
+__pycache__/
+*.py[cod]
+uploads/*
+!uploads/.gitkeep
+ml/saved_models/*.joblib
+ml/saved_models/*.pkl
+.pytest_cache/
+tmp/
+output/
+Leaky.java
+requirrements.txt
